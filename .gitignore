@@ -14,6 +14,9 @@ Makefile
 *.dylib
 *.a
 *.lib
+build*/
+dist/
+installer_output/
 
 # moc/uic/rcc
 moc_*.cpp
