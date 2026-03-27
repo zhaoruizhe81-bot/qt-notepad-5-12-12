@@ -1,0 +1,30 @@
+# qmake
+.qmake.stash
+Makefile
+*.pro.user
+*.pro.user.*
+
+# build outputs
+*.o
+*.obj
+*.app
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# moc/uic/rcc
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+# Qt Creator / IDE
+CMakeLists.txt.user*
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
